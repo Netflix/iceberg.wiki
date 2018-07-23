@@ -1,1 +1,0 @@
-![](images/Iceberg-logo.png)
